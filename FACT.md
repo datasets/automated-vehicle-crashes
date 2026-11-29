@@ -1,8 +1,8 @@
 # Fact check: automated-vehicle-crashes
 
-Claim (README "What stands out"): Under the same reporting rules (the Third Amended order, reports filed from 16 June 2025), companies filed 411 crash reports for ADS vehicles for crashes in July-September 2026, 2.1 times the 194 for July-September 2025. Each of those reports was a different crash. Waymo filed 319 of the 411 (163 of the 194 a year earlier).
+Claim (README "What stands out"): Under the same reporting rules (the Third Amended order, reports filed from 16 June 2025), companies filed 411 crash reports for ADS vehicles for crashes in July-September 2026, 2.1 times the 194 for July-September 2025. Within each quarter, every report has a different nonblank Same Incident ID. Waymo filed 319 of the 411 (163 of the 194 a year earlier).
 
-Also in the README and PACK.md: 9,088 reports (3,644 ADS, 5,359 Level 2 ADAS, 85 other or unknown), about 8,654 distinct crashes, 42 reports without a Same Incident ID; 4,614 of 5,359 Level 2 reports with unknown severity; 2,115 of 3,644 ADS and 19 of 5,359 Level 2 reports first filed as Monthly; June 2025 crashes: 26 reports under the old rules, 149 under the new; 18 reports of crashes before June 2021, 25 undated; data received to October 2026; ADS reports per crash year 2021-2026; fatality reports by system.
+Also in the README (after Codex fact check, 2026-11-29: headline is company-neutral; Waymo figures sit in a separate sentence with a not-a-safety-ranking caveat) and PACK.md: 9,088 reports (3,644 ADS, 5,359 Level 2 ADAS, 85 other or unknown), about 8,654 distinct crashes, 42 reports without a Same Incident ID; 4,614 of 5,359 Level 2 reports with unknown severity; 2,115 of 3,644 ADS and 19 of 5,359 Level 2 reports whose earliest available version is Monthly (five reports lack version 1 in the source snapshot: 502-1697, 502-2973, 30414-3650, 13781-4296, 31101-7044, so "first" means earliest available); June 2025 crashes: 26 reports under the old rules, 149 under the new; 18 reports of crashes before June 2021, 25 undated; data received to October 2026; ADS reports per crash year 2021-2026; fatality reports by system; monthly `incidents` sum to 8,649 against 8,654 file-wide groups (cell-level deduplication, not additive); 0 blank incident IDs within the two quarters; source columns 116 current, 137 archived; `state` values UNK 35, DC 24, PR 5, PW 1, blank 34.
 
 Data as of NHTSA's release of 16 November 2026 (reports received through 15 October 2026), retrieved 2026-11-29.
 
@@ -24,6 +24,9 @@ console.log({
  blankIncidentIds:R.filter(r=>!r.same_incident_id).length,
  adsQ3_2025:q25.length,adsQ3_2026:q26.length,ratio:(q26.length/q25.length).toFixed(2),
  distinctCrashesQ3:[new Set(q25.map(r=>r.same_incident_id)).size,new Set(q26.map(r=>r.same_incident_id)).size],
+ blankIncidentIdsQ3:[q25.filter(r=>!r.same_incident_id).length,q26.filter(r=>!r.same_incident_id).length],
+ monthlyIncidentsSum:M.reduce((t,x)=>t+ +x.incidents,0),
+ stateCounts:Object.fromEntries(["UNK","DC","PR","PW",""].map(s=>[s||"blank",R.filter(r=>r.state==s).length])),
  regimeQ3:[by(q25,"order_regime"),by(q26,"order_regime")],
  waymoQ3:[q25.filter(r=>r.reporting_entity=="Waymo LLC").length,q26.filter(r=>r.reporting_entity=="Waymo LLC").length],
  monthlyFileQ3:[msum("ads","2025-07","2025-09","reports"),msum("ads","2026-07","2026-09","reports")],

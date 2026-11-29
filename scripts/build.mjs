@@ -118,7 +118,7 @@ for (const r of reports) if (Object.values(r).some((v) => String(v).includes("ï¿
 // Data received through: the latest submission month in the files.
 const lastSub = reports.reduce((m, r) => (r.latest_submission_month > m ? r.latest_submission_month : m), "");
 
-// Aggregates cover incidents from June 2021 (the order took effect on 29 June 2021) to lastSub.
+// Aggregates cover incidents from June 2021 (the original order was issued on 29 June 2021) to lastSub.
 // The few reports of earlier crashes (2019-May 2021) stay in the report file only.
 const sysList = Object.values(SYSTEMS);
 const FIRST_MONTH = "2021-06";
