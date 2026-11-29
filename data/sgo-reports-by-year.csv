@@ -1,0 +1,800 @@
+year,system,breakdown,category,reports
+2021,ads,reporting_entity,Waymo LLC,44
+2021,ads,reporting_entity,Transdev Alternative Services,31
+2021,ads,reporting_entity,Cruise LLC,11
+2021,ads,reporting_entity,"Zoox, Inc.",7
+2021,ads,reporting_entity,Argo AI,6
+2021,ads,reporting_entity,"General Motors, LLC",5
+2021,ads,reporting_entity,Easymile Inc.,4
+2021,ads,reporting_entity,Ford Motor Company,3
+2021,ads,reporting_entity,May Mobility,3
+2021,ads,reporting_entity,Pony.ai,2
+2021,ads,reporting_entity,Toyota Motor Engineering & Manufacturing,2
+2021,ads,reporting_entity,WeRide Corp,2
+2021,ads,reporting_entity,Apple Inc.,1
+2021,ads,reporting_entity,"Beep, Inc.",1
+2021,ads,reporting_entity,Hyundai Motor America,1
+2021,ads,reporting_entity,Local Motors Industries,1
+2021,ads,reporting_entity,"Navistar, Inc.",1
+2021,ads,reporting_entity,NAVYA Inc.,1
+2021,ads,reporting_entity,Robotic Research,1
+2021,ads,make,JAGUAR,63
+2021,ads,make,CHRYSLER,12
+2021,ads,make,CRUISE,9
+2021,ads,make,FORD,9
+2021,ads,make,CHEVROLET,7
+2021,ads,make,TOYOTA,7
+2021,ads,make,LEXUS,6
+2021,ads,make,EZ10,4
+2021,ads,make,HYUNDAI,3
+2021,ads,make,LOCAL MOTORS,2
+2021,ads,make,INTERNATIONAL,1
+2021,ads,make,LINCOLN,1
+2021,ads,make,NAVYA,1
+2021,ads,make,NISSAN,1
+2021,ads,make,OLLI,1
+2021,ads,injury_severity,no_injury,113
+2021,ads,injury_severity,unknown,8
+2021,ads,injury_severity,minor,6
+2021,ads,crash_with,Passenger Car,69
+2021,ads,crash_with,SUV,22
+2021,ads,crash_with,Pickup Truck,14
+2021,ads,crash_with,Van,6
+2021,ads,crash_with,Non-Motorist: Cyclist,5
+2021,ads,crash_with,"Other, see Narrative",5
+2021,ads,crash_with,Other Fixed Object,4
+2021,ads,crash_with,Non-Motorist: Other,1
+2021,ads,crash_with,Pole / Tree,1
+2021,ads,order_regime,original_to_second_amendment,127
+2021,l2_adas,reporting_entity,"Tesla, Inc.",156
+2021,l2_adas,reporting_entity,Honda (American Honda Motor Co.),51
+2021,l2_adas,reporting_entity,"Subaru of America, Inc.",10
+2021,l2_adas,reporting_entity,Ford Motor Company,3
+2021,l2_adas,reporting_entity,"BMW of North America, LLC",2
+2021,l2_adas,reporting_entity,Toyota Motor Engineering & Manufacturing,2
+2021,l2_adas,reporting_entity,APTIV,1
+2021,l2_adas,reporting_entity,"General Motors, LLC",1
+2021,l2_adas,reporting_entity,Hyundai Motor America,1
+2021,l2_adas,reporting_entity,"Lucid USA, Inc.",1
+2021,l2_adas,reporting_entity,"Mercedes-Benz USA, LLC",1
+2021,l2_adas,reporting_entity,"Navistar, Inc.",1
+2021,l2_adas,reporting_entity,"Porsche Cars North America, Inc.",1
+2021,l2_adas,make,TESLA,156
+2021,l2_adas,make,HONDA,37
+2021,l2_adas,make,ACURA,13
+2021,l2_adas,make,SUBARU,10
+2021,l2_adas,make,FORD,3
+2021,l2_adas,make,BMW,2
+2021,l2_adas,make,TOYOTA,2
+2021,l2_adas,make,ACRUA,1
+2021,l2_adas,make,CADILLAC,1
+2021,l2_adas,make,HYUNDAI,1
+2021,l2_adas,make,INTERNATIONAL,1
+2021,l2_adas,make,JEEP,1
+2021,l2_adas,make,LUCID MOTORS,1
+2021,l2_adas,make,MERCEDES-BENZ,1
+2021,l2_adas,make,PORSCHE,1
+2021,l2_adas,injury_severity,unknown,177
+2021,l2_adas,injury_severity,no_injury,21
+2021,l2_adas,injury_severity,minor,14
+2021,l2_adas,injury_severity,moderate,14
+2021,l2_adas,injury_severity,fatality,3
+2021,l2_adas,injury_severity,serious,2
+2021,l2_adas,crash_with,Unknown,83
+2021,l2_adas,crash_with,Other Fixed Object,44
+2021,l2_adas,crash_with,Passenger Car,38
+2021,l2_adas,crash_with,Pole / Tree,17
+2021,l2_adas,crash_with,Animal,10
+2021,l2_adas,crash_with,Heavy Truck,9
+2021,l2_adas,crash_with,Pickup Truck,9
+2021,l2_adas,crash_with,SUV,8
+2021,l2_adas,crash_with,"Other, see Narrative",7
+2021,l2_adas,crash_with,Van,3
+2021,l2_adas,crash_with,Non-Motorist: Pedestrian,2
+2021,l2_adas,crash_with,Non-Motorist: Cyclist,1
+2021,l2_adas,order_regime,original_to_second_amendment,231
+2021,other_or_unknown,reporting_entity,"General Motors, LLC",5
+2021,other_or_unknown,reporting_entity,NVIDIA CORP,3
+2021,other_or_unknown,reporting_entity,"Chrysler (FCA US, LLC)",2
+2021,other_or_unknown,reporting_entity,comma.ai,1
+2021,other_or_unknown,reporting_entity,"Kia America, Inc.",1
+2021,other_or_unknown,reporting_entity,Nuro,1
+2021,other_or_unknown,reporting_entity,"Volvo Car USA, LLC",1
+2021,other_or_unknown,make,CHEVROLET,4
+2021,other_or_unknown,make,FORD,3
+2021,other_or_unknown,make,JEEP,2
+2021,other_or_unknown,make,AUDI,1
+2021,other_or_unknown,make,CADILLAC,1
+2021,other_or_unknown,make,KIA,1
+2021,other_or_unknown,make,TOYOTA,1
+2021,other_or_unknown,make,VOLVO,1
+2021,other_or_unknown,injury_severity,no_injury,10
+2021,other_or_unknown,injury_severity,unknown,3
+2021,other_or_unknown,injury_severity,fatality,1
+2021,other_or_unknown,crash_with,Passenger Car,7
+2021,other_or_unknown,crash_with,Other Fixed Object,3
+2021,other_or_unknown,crash_with,Non-Motorist: Cyclist,1
+2021,other_or_unknown,crash_with,"Other, see Narrative",1
+2021,other_or_unknown,crash_with,Pickup Truck,1
+2021,other_or_unknown,crash_with,SUV,1
+2021,other_or_unknown,order_regime,original_to_second_amendment,14
+2022,ads,reporting_entity,Waymo LLC,82
+2022,ads,reporting_entity,Transdev Alternative Services,41
+2022,ads,reporting_entity,Cruise LLC,28
+2022,ads,reporting_entity,"General Motors, LLC",28
+2022,ads,reporting_entity,"Zoox, Inc.",21
+2022,ads,reporting_entity,Argo AI,14
+2022,ads,reporting_entity,Ford Motor Company,14
+2022,ads,reporting_entity,May Mobility,6
+2022,ads,reporting_entity,Toyota Motor Engineering & Manufacturing,5
+2022,ads,reporting_entity,"Mercedes-Benz USA, LLC",3
+2022,ads,reporting_entity,Pony.ai,3
+2022,ads,reporting_entity,"Beep, Inc.",2
+2022,ads,reporting_entity,"Daimler Trucks North America, LLC",2
+2022,ads,reporting_entity,Easymile Inc.,2
+2022,ads,reporting_entity,Kodiak Robotics,2
+2022,ads,reporting_entity,"TORC Robotics, Inc.",2
+2022,ads,reporting_entity,Apple Inc.,1
+2022,ads,reporting_entity,"Aurora Operations, Inc.",1
+2022,ads,reporting_entity,"Chrysler (FCA US, LLC)",1
+2022,ads,reporting_entity,First Transit,1
+2022,ads,reporting_entity,Motional,1
+2022,ads,reporting_entity,"Navistar, Inc.",1
+2022,ads,reporting_entity,NVIDIA CORP,1
+2022,ads,reporting_entity,PACCAR Incorporated,1
+2022,ads,reporting_entity,"Robert Bosch, LLC",1
+2022,ads,reporting_entity,TuSimple,1
+2022,ads,reporting_entity,"Volvo Car USA, LLC",1
+2022,ads,reporting_entity,WeRide Corp,1
+2022,ads,make,JAGUAR,106
+2022,ads,make,CRUISE,56
+2022,ads,make,FORD,28
+2022,ads,make,TOYOTA,25
+2022,ads,make,PETERBILT,13
+2022,ads,make,LEXUS,8
+2022,ads,make,CHRYSLER,5
+2022,ads,make,FREIGHTLINER,4
+2022,ads,make,HYUNDAI,4
+2022,ads,make,MERCEDES-BENZ,4
+2022,ads,make,INTERNATIONAL,2
+2022,ads,make,KENWORTH MOTOR TRUCK CO,2
+2022,ads,make,LIGIER,2
+2022,ads,make,NAVYA,2
+2022,ads,make,EQS,1
+2022,ads,make,JEEP,1
+2022,ads,make,KENWORTH,1
+2022,ads,make,LIGIER GROUP,1
+2022,ads,make,NISSAN,1
+2022,ads,make,POLESTAR,1
+2022,ads,injury_severity,no_injury,222
+2022,ads,injury_severity,minor,26
+2022,ads,injury_severity,unknown,10
+2022,ads,injury_severity,moderate,7
+2022,ads,injury_severity,serious,2
+2022,ads,crash_with,Passenger Car,115
+2022,ads,crash_with,SUV,42
+2022,ads,crash_with,"Other, see Narrative",23
+2022,ads,crash_with,Pickup Truck,23
+2022,ads,crash_with,Non-Motorist: Cyclist,16
+2022,ads,crash_with,Heavy Truck,14
+2022,ads,crash_with,Motorcycle,9
+2022,ads,crash_with,Van,8
+2022,ads,crash_with,Other Fixed Object,7
+2022,ads,crash_with,Animal,3
+2022,ads,crash_with,Non-Motorist: Pedestrian,3
+2022,ads,crash_with,Non-Motorist: Other,2
+2022,ads,crash_with,Bus,1
+2022,ads,crash_with,Unknown,1
+2022,ads,order_regime,original_to_second_amendment,267
+2022,l2_adas,reporting_entity,"Tesla, Inc.",454
+2022,l2_adas,reporting_entity,Honda (American Honda Motor Co.),44
+2022,l2_adas,reporting_entity,Toyota Motor Engineering & Manufacturing,11
+2022,l2_adas,reporting_entity,"Subaru of America, Inc.",9
+2022,l2_adas,reporting_entity,Ford Motor Company,4
+2022,l2_adas,reporting_entity,"BMW of North America, LLC",3
+2022,l2_adas,reporting_entity,"Kia America, Inc.",3
+2022,l2_adas,reporting_entity,"Mercedes-Benz USA, LLC",3
+2022,l2_adas,reporting_entity,"Chrysler (FCA US, LLC)",2
+2022,l2_adas,reporting_entity,"Daimler Trucks North America, LLC",2
+2022,l2_adas,reporting_entity,"General Motors, LLC",2
+2022,l2_adas,reporting_entity,"Lucid USA, Inc.",2
+2022,l2_adas,reporting_entity,"Navistar, Inc.",2
+2022,l2_adas,reporting_entity,"Nissan North America, Inc.",2
+2022,l2_adas,reporting_entity,NVIDIA CORP,2
+2022,l2_adas,reporting_entity,Hyundai Motor America,1
+2022,l2_adas,reporting_entity,"Maserati North America, Inc.",1
+2022,l2_adas,reporting_entity,"Porsche Cars North America, Inc.",1
+2022,l2_adas,reporting_entity,"Volkswagen Group of America, Inc.",1
+2022,l2_adas,make,TESLA,454
+2022,l2_adas,make,HONDA,36
+2022,l2_adas,make,SUBARU,9
+2022,l2_adas,make,ACURA,8
+2022,l2_adas,make,TOYOTA,8
+2022,l2_adas,make,MERCEDES-BENZ,5
+2022,l2_adas,make,FORD,4
+2022,l2_adas,make,BMW,3
+2022,l2_adas,make,KIA,3
+2022,l2_adas,make,LEXUS,3
+2022,l2_adas,make,CADILLAC,2
+2022,l2_adas,make,FREIGHTLINER,2
+2022,l2_adas,make,INTERNATIONAL,2
+2022,l2_adas,make,JEEP,2
+2022,l2_adas,make,LUCID,2
+2022,l2_adas,make,NISSAN,2
+2022,l2_adas,make,AUDI,1
+2022,l2_adas,make,GENESIS,1
+2022,l2_adas,make,MASERATI,1
+2022,l2_adas,make,PORSCHE,1
+2022,l2_adas,injury_severity,unknown,451
+2022,l2_adas,injury_severity,no_injury,44
+2022,l2_adas,injury_severity,minor,23
+2022,l2_adas,injury_severity,fatality,13
+2022,l2_adas,injury_severity,moderate,11
+2022,l2_adas,injury_severity,serious,7
+2022,l2_adas,crash_with,Unknown,158
+2022,l2_adas,crash_with,Other Fixed Object,129
+2022,l2_adas,crash_with,Passenger Car,90
+2022,l2_adas,crash_with,SUV,50
+2022,l2_adas,crash_with,"Other, see Narrative",49
+2022,l2_adas,crash_with,Pickup Truck,25
+2022,l2_adas,crash_with,Heavy Truck,11
+2022,l2_adas,crash_with,Pole / Tree,9
+2022,l2_adas,crash_with,Van,9
+2022,l2_adas,crash_with,Animal,7
+2022,l2_adas,crash_with,First Responder Vehicle,4
+2022,l2_adas,crash_with,Motorcycle,4
+2022,l2_adas,crash_with,Non-Motorist: Pedestrian,3
+2022,l2_adas,crash_with,Bus,1
+2022,l2_adas,order_regime,original_to_second_amendment,549
+2022,other_or_unknown,reporting_entity,Transdev Alternative Services,32
+2022,other_or_unknown,reporting_entity,comma.ai,1
+2022,other_or_unknown,make,JAGUAR,31
+2022,other_or_unknown,make,PETERBILT,1
+2022,other_or_unknown,make,TOYOTA,1
+2022,other_or_unknown,injury_severity,no_injury,28
+2022,other_or_unknown,injury_severity,unknown,3
+2022,other_or_unknown,injury_severity,minor,2
+2022,other_or_unknown,crash_with,Passenger Car,13
+2022,other_or_unknown,crash_with,SUV,7
+2022,other_or_unknown,crash_with,Pickup Truck,3
+2022,other_or_unknown,crash_with,Heavy Truck,2
+2022,other_or_unknown,crash_with,Motorcycle,2
+2022,other_or_unknown,crash_with,"Other, see Narrative",2
+2022,other_or_unknown,crash_with,Animal,1
+2022,other_or_unknown,crash_with,Non-Motorist: Cyclist,1
+2022,other_or_unknown,crash_with,Other Fixed Object,1
+2022,other_or_unknown,crash_with,Van,1
+2022,other_or_unknown,order_regime,original_to_second_amendment,33
+2023,ads,reporting_entity,Waymo LLC,124
+2023,ads,reporting_entity,Cruise LLC,112
+2023,ads,reporting_entity,"General Motors, LLC",112
+2023,ads,reporting_entity,Transdev Alternative Services,33
+2023,ads,reporting_entity,"Zoox, Inc.",15
+2023,ads,reporting_entity,"Beep, Inc.",5
+2023,ads,reporting_entity,May Mobility,5
+2023,ads,reporting_entity,Motional,4
+2023,ads,reporting_entity,PACCAR Incorporated,4
+2023,ads,reporting_entity,WeRide Corp,4
+2023,ads,reporting_entity,Apollo Autonomous Driving USA,3
+2023,ads,reporting_entity,"Aurora Operations, Inc.",3
+2023,ads,reporting_entity,Hyundai Motor America,3
+2023,ads,reporting_entity,Kodiak Robotics,3
+2023,ads,reporting_entity,"Mercedes-Benz USA, LLC",3
+2023,ads,reporting_entity,Pony.ai,2
+2023,ads,reporting_entity,Ambarella,1
+2023,ads,reporting_entity,Apple Inc.,1
+2023,ads,reporting_entity,Avride Inc.,1
+2023,ads,reporting_entity,"Daimler Trucks North America, LLC",1
+2023,ads,reporting_entity,Ghost Autonomy Inc.,1
+2023,ads,reporting_entity,"Lucid USA, Inc.",1
+2023,ads,reporting_entity,Robotic Research,1
+2023,ads,reporting_entity,"TORC Robotics, Inc.",1
+2023,ads,make,CRUISE,223
+2023,ads,make,JAGUAR,155
+2023,ads,make,TOYOTA,20
+2023,ads,make,HYUNDAI,9
+2023,ads,make,NAVYA,5
+2023,ads,make,PETERBILT,5
+2023,ads,make,KENWORTH MOTOR TRUCK CO,4
+2023,ads,make,NISSAN,4
+2023,ads,make,CHRYSLER,3
+2023,ads,make,LEXUS,3
+2023,ads,make,LINCOLN,3
+2023,ads,make,MERCEDES-BENZ,3
+2023,ads,make,FREIGHTLINER,2
+2023,ads,make,CRUI9SE,1
+2023,ads,make,KENWORTH,1
+2023,ads,make,LOCAL MOTORS,1
+2023,ads,make,LUCID,1
+2023,ads,injury_severity,no_injury,386
+2023,ads,injury_severity,minor,35
+2023,ads,injury_severity,unknown,9
+2023,ads,injury_severity,moderate,8
+2023,ads,injury_severity,serious,5
+2023,ads,crash_with,Passenger Car,158
+2023,ads,crash_with,SUV,78
+2023,ads,crash_with,Heavy Truck,50
+2023,ads,crash_with,"Other, see Narrative",46
+2023,ads,crash_with,Pickup Truck,44
+2023,ads,crash_with,Van,20
+2023,ads,crash_with,Non-Motorist: Cyclist,12
+2023,ads,crash_with,Other Fixed Object,9
+2023,ads,crash_with,Bus,7
+2023,ads,crash_with,Animal,6
+2023,ads,crash_with,Motorcycle,4
+2023,ads,crash_with,Non-Motorist: Pedestrian,4
+2023,ads,crash_with,First Responder Vehicle,3
+2023,ads,crash_with,Non-Motorist: Other,2
+2023,ads,order_regime,original_to_second_amendment,443
+2023,l2_adas,reporting_entity,"Tesla, Inc.",554
+2023,l2_adas,reporting_entity,"General Motors, LLC",11
+2023,l2_adas,reporting_entity,Toyota Motor Engineering & Manufacturing,8
+2023,l2_adas,reporting_entity,"Kia America, Inc.",7
+2023,l2_adas,reporting_entity,"Subaru of America, Inc.",7
+2023,l2_adas,reporting_entity,Ford Motor Company,6
+2023,l2_adas,reporting_entity,Honda (American Honda Motor Co.),6
+2023,l2_adas,reporting_entity,"BMW of North America, LLC",5
+2023,l2_adas,reporting_entity,"Nissan North America, Inc.",3
+2023,l2_adas,reporting_entity,"Daimler Trucks North America, LLC",2
+2023,l2_adas,reporting_entity,Hyundai Motor America,2
+2023,l2_adas,reporting_entity,"Lucid USA, Inc.",2
+2023,l2_adas,reporting_entity,"Rivian Automotive, LLC",2
+2023,l2_adas,reporting_entity,"Chrysler (FCA US, LLC)",1
+2023,l2_adas,reporting_entity,Mazda North American Operations,1
+2023,l2_adas,reporting_entity,"Mercedes-Benz USA, LLC",1
+2023,l2_adas,make,TESLA,553
+2023,l2_adas,make,CHEVROLET,7
+2023,l2_adas,make,KIA,7
+2023,l2_adas,make,SUBARU,7
+2023,l2_adas,make,TOYOTA,7
+2023,l2_adas,make,FORD,6
+2023,l2_adas,make,BMW,5
+2023,l2_adas,make,HONDA,5
+2023,l2_adas,make,GMC,3
+2023,l2_adas,make,NISSAN,3
+2023,l2_adas,make,FREIGHTLINER,2
+2023,l2_adas,make,HYUNDAI,2
+2023,l2_adas,make,RIVIAN,2
+2023,l2_adas,make,ACURA,1
+2023,l2_adas,make,CADILLAC,1
+2023,l2_adas,make,JEEP,1
+2023,l2_adas,make,LEXUS,1
+2023,l2_adas,make,LUCID,1
+2023,l2_adas,make,LUCID AIR,1
+2023,l2_adas,make,MAZDA,1
+2023,l2_adas,make,MERCEDES-BENZ,1
+2023,l2_adas,make,UNKNOWN,1
+2023,l2_adas,injury_severity,unknown,540
+2023,l2_adas,injury_severity,no_injury,32
+2023,l2_adas,injury_severity,minor,16
+2023,l2_adas,injury_severity,fatality,14
+2023,l2_adas,injury_severity,serious,11
+2023,l2_adas,injury_severity,moderate,5
+2023,l2_adas,crash_with,Other Fixed Object,158
+2023,l2_adas,crash_with,Unknown,146
+2023,l2_adas,crash_with,Passenger Car,104
+2023,l2_adas,crash_with,SUV,61
+2023,l2_adas,crash_with,"Other, see Narrative",37
+2023,l2_adas,crash_with,Pickup Truck,30
+2023,l2_adas,crash_with,Heavy Truck,25
+2023,l2_adas,crash_with,Animal,17
+2023,l2_adas,crash_with,Pole / Tree,16
+2023,l2_adas,crash_with,Van,14
+2023,l2_adas,crash_with,Non-Motorist: Pedestrian,5
+2023,l2_adas,crash_with,First Responder Vehicle,3
+2023,l2_adas,crash_with,Bus,1
+2023,l2_adas,crash_with,Motorcycle,1
+2023,l2_adas,order_regime,original_to_second_amendment,611
+2023,l2_adas,order_regime,third_amendment,7
+2023,other_or_unknown,reporting_entity,"Tesla, Inc.",1
+2023,other_or_unknown,make,TESLA,1
+2023,other_or_unknown,injury_severity,fatality,1
+2023,other_or_unknown,crash_with,Pole / Tree,1
+2023,other_or_unknown,order_regime,third_amendment,1
+2024,ads,reporting_entity,Waymo LLC,462
+2024,ads,reporting_entity,Transdev Alternative Services,29
+2024,ads,reporting_entity,"Zoox, Inc.",24
+2024,ads,reporting_entity,PACCAR Incorporated,12
+2024,ads,reporting_entity,"Aurora Operations, Inc.",11
+2024,ads,reporting_entity,May Mobility,8
+2024,ads,reporting_entity,Nuro,8
+2024,ads,reporting_entity,Mobileye Vision Technologies,5
+2024,ads,reporting_entity,"Volkswagen Group of America, Inc.",5
+2024,ads,reporting_entity,Cruise LLC,4
+2024,ads,reporting_entity,"General Motors, LLC",4
+2024,ads,reporting_entity,WeRide Corp,4
+2024,ads,reporting_entity,Hyundai Motor America,3
+2024,ads,reporting_entity,Motional,3
+2024,ads,reporting_entity,"Beep, Inc.",2
+2024,ads,reporting_entity,"VinFast Auto, LLC",2
+2024,ads,reporting_entity,Avride Inc.,1
+2024,ads,reporting_entity,Ghost Autonomy Inc.,1
+2024,ads,reporting_entity,"Kia America, Inc.",1
+2024,ads,reporting_entity,Kodiak Robotics,1
+2024,ads,reporting_entity,Oxbotica,1
+2024,ads,reporting_entity,Pony.ai,1
+2024,ads,make,JAGUAR,432
+2024,ads,make,JLR,59
+2024,ads,make,TOYOTA,39
+2024,ads,make,PETERBILT,22
+2024,ads,make,VOLKSWAGEN,10
+2024,ads,make,CRUISE,8
+2024,ads,make,HYUNDAI,6
+2024,ads,make,NISSAN,4
+2024,ads,make,KENWORTH,2
+2024,ads,make,VINFAST,2
+2024,ads,make,ZOOX,2
+2024,ads,make,HUYNDAI,1
+2024,ads,make,KIA,1
+2024,ads,make,LINCOLN,1
+2024,ads,make,LOCAL MOTORS,1
+2024,ads,make,LOCAL MOTORS (LOCM),1
+2024,ads,make,NAVYA,1
+2024,ads,injury_severity,no_injury,523
+2024,ads,injury_severity,minor,38
+2024,ads,injury_severity,moderate,16
+2024,ads,injury_severity,unknown,13
+2024,ads,injury_severity,serious,2
+2024,ads,crash_with,Passenger Car,220
+2024,ads,crash_with,SUV,134
+2024,ads,crash_with,"Other, see Narrative",66
+2024,ads,crash_with,Pickup Truck,38
+2024,ads,crash_with,Heavy Truck,36
+2024,ads,crash_with,Other Fixed Object,29
+2024,ads,crash_with,Van,20
+2024,ads,crash_with,Animal,11
+2024,ads,crash_with,Non-Motorist: Cyclist,11
+2024,ads,crash_with,Bus,9
+2024,ads,crash_with,Motorcycle,9
+2024,ads,crash_with,First Responder Vehicle,3
+2024,ads,crash_with,Non-Motorist: Other,3
+2024,ads,crash_with,Non-Motorist: Pedestrian,2
+2024,ads,crash_with,Pole / Tree,1
+2024,ads,order_regime,original_to_second_amendment,592
+2024,l2_adas,reporting_entity,"Tesla, Inc.",715
+2024,l2_adas,reporting_entity,"General Motors, LLC",26
+2024,l2_adas,reporting_entity,"Subaru of America, Inc.",19
+2024,l2_adas,reporting_entity,Ford Motor Company,11
+2024,l2_adas,reporting_entity,"Nissan North America, Inc.",9
+2024,l2_adas,reporting_entity,"BMW of North America, LLC",8
+2024,l2_adas,reporting_entity,"Mercedes-Benz USA, LLC",6
+2024,l2_adas,reporting_entity,"Rivian Automotive, LLC",6
+2024,l2_adas,reporting_entity,"Volkswagen Group of America, Inc.",6
+2024,l2_adas,reporting_entity,"Lucid USA, Inc.",4
+2024,l2_adas,reporting_entity,Toyota Motor Engineering & Manufacturing,4
+2024,l2_adas,reporting_entity,Honda (American Honda Motor Co.),3
+2024,l2_adas,reporting_entity,Hyundai Motor America,3
+2024,l2_adas,reporting_entity,"Volvo Car USA, LLC",3
+2024,l2_adas,reporting_entity,Mobileye Vision Technologies,2
+2024,l2_adas,reporting_entity,APTIV,1
+2024,l2_adas,reporting_entity,"Kia America, Inc.",1
+2024,l2_adas,reporting_entity,Latitude AI,1
+2024,l2_adas,reporting_entity,"Polestar Automotive USA, Inc.",1
+2024,l2_adas,reporting_entity,Pony.ai,1
+2024,l2_adas,make,TESLA,715
+2024,l2_adas,make,SUBARU,19
+2024,l2_adas,make,FORD,14
+2024,l2_adas,make,CADILLAC,10
+2024,l2_adas,make,GMC,9
+2024,l2_adas,make,NISSAN,9
+2024,l2_adas,make,BMW,8
+2024,l2_adas,make,CHEVROLET,6
+2024,l2_adas,make,MERCEDES-BENZ,6
+2024,l2_adas,make,RIVIAN,6
+2024,l2_adas,make,VOLKSWAGEN,6
+2024,l2_adas,make,LUCID,4
+2024,l2_adas,make,TOYOTA,4
+2024,l2_adas,make,HONDA,3
+2024,l2_adas,make,HYUNDAI,3
+2024,l2_adas,make,VOLVO,3
+2024,l2_adas,make,BUICK,1
+2024,l2_adas,make,DODGE,1
+2024,l2_adas,make,KIA,1
+2024,l2_adas,make,LINCOLN,1
+2024,l2_adas,make,POLESTAR,1
+2024,l2_adas,injury_severity,unknown,667
+2024,l2_adas,injury_severity,no_injury,104
+2024,l2_adas,injury_severity,minor,27
+2024,l2_adas,injury_severity,fatality,12
+2024,l2_adas,injury_severity,serious,12
+2024,l2_adas,injury_severity,moderate,8
+2024,l2_adas,crash_with,Unknown,367
+2024,l2_adas,crash_with,Other Fixed Object,175
+2024,l2_adas,crash_with,Passenger Car,92
+2024,l2_adas,crash_with,SUV,56
+2024,l2_adas,crash_with,"Other, see Narrative",47
+2024,l2_adas,crash_with,Pickup Truck,33
+2024,l2_adas,crash_with,Heavy Truck,17
+2024,l2_adas,crash_with,Pole / Tree,14
+2024,l2_adas,crash_with,Animal,13
+2024,l2_adas,crash_with,Van,6
+2024,l2_adas,crash_with,First Responder Vehicle,4
+2024,l2_adas,crash_with,Non-Motorist: Cyclist,2
+2024,l2_adas,crash_with,Non-Motorist: Pedestrian,2
+2024,l2_adas,crash_with,Bus,1
+2024,l2_adas,crash_with,Motorcycle,1
+2024,l2_adas,order_regime,original_to_second_amendment,826
+2024,l2_adas,order_regime,third_amendment,4
+2024,other_or_unknown,reporting_entity,APTIV,1
+2024,other_or_unknown,make,FORD,1
+2024,other_or_unknown,injury_severity,no_injury,1
+2024,other_or_unknown,crash_with,"Other, see Narrative",1
+2024,other_or_unknown,order_regime,original_to_second_amendment,1
+2025,ads,reporting_entity,Waymo LLC,899
+2025,ads,reporting_entity,"Zoox, Inc.",50
+2025,ads,reporting_entity,Avride Inc.,18
+2025,ads,reporting_entity,May Mobility,16
+2025,ads,reporting_entity,Motional,11
+2025,ads,reporting_entity,"Tesla, Inc.",10
+2025,ads,reporting_entity,Hyundai Motor America,7
+2025,ads,reporting_entity,Transdev Alternative Services,6
+2025,ads,reporting_entity,"Aurora Operations, Inc.",5
+2025,ads,reporting_entity,PACCAR Incorporated,4
+2025,ads,reporting_entity,"Beep, Inc.",3
+2025,ads,reporting_entity,Nuro,3
+2025,ads,reporting_entity,Kodiak Robotics,2
+2025,ads,reporting_entity,AutoX Technologies Inc,1
+2025,ads,reporting_entity,"Mercedes-Benz USA, LLC",1
+2025,ads,reporting_entity,NVIDIA CORP,1
+2025,ads,reporting_entity,"Ohmio, Inc.",1
+2025,ads,reporting_entity,Oxbotica,1
+2025,ads,reporting_entity,PlusAI Inc,1
+2025,ads,reporting_entity,Stack AV,1
+2025,ads,reporting_entity,WeRide Corp,1
+2025,ads,make,JAGUAR,894
+2025,ads,make,TOYOTA,51
+2025,ads,make,HYUNDAI,36
+2025,ads,make,ZOOX,18
+2025,ads,make,TESLA,10
+2025,ads,make,PETERBILT,8
+2025,ads,make,KENWORTH,5
+2025,ads,make,FORD,4
+2025,ads,make,JLR,4
+2025,ads,make,ZEEKR,4
+2025,ads,make,JAQUAR,2
+2025,ads,make,MERCEDES-BENZ,2
+2025,ads,make,2024,1
+2025,ads,make,CHRYSLER,1
+2025,ads,make,NISSAN,1
+2025,ads,make,OHMIO,1
+2025,ads,injury_severity,no_injury,931
+2025,ads,injury_severity,minor,89
+2025,ads,injury_severity,unknown,10
+2025,ads,injury_severity,moderate,9
+2025,ads,injury_severity,fatality,2
+2025,ads,injury_severity,serious,1
+2025,ads,crash_with,Passenger Car,361
+2025,ads,crash_with,SUV,235
+2025,ads,crash_with,Pickup Truck,99
+2025,ads,crash_with,"Other, see Narrative",94
+2025,ads,crash_with,Heavy Truck,91
+2025,ads,crash_with,Other Fixed Object,42
+2025,ads,crash_with,Bus,36
+2025,ads,crash_with,Van,31
+2025,ads,crash_with,Motorcycle,14
+2025,ads,crash_with,Non-Motorist: Cyclist,14
+2025,ads,crash_with,Animal,9
+2025,ads,crash_with,First Responder Vehicle,6
+2025,ads,crash_with,Non-Motorist: Other,6
+2025,ads,crash_with,Non-Motorist: Scooter - Skateboard,2
+2025,ads,crash_with,Non-Motorist: Pedestrian,1
+2025,ads,crash_with,Pole / Tree,1
+2025,ads,order_regime,third_amendment,573
+2025,ads,order_regime,original_to_second_amendment,469
+2025,l2_adas,reporting_entity,"Tesla, Inc.",1042
+2025,l2_adas,reporting_entity,"General Motors, LLC",66
+2025,l2_adas,reporting_entity,"Subaru of America, Inc.",16
+2025,l2_adas,reporting_entity,Ford Motor Company,12
+2025,l2_adas,reporting_entity,Toyota Motor Engineering & Manufacturing,11
+2025,l2_adas,reporting_entity,"Rivian Automotive, LLC",10
+2025,l2_adas,reporting_entity,"BMW of North America, LLC",7
+2025,l2_adas,reporting_entity,Hyundai Motor America,7
+2025,l2_adas,reporting_entity,"Kia America, Inc.",6
+2025,l2_adas,reporting_entity,"Mercedes-Benz USA, LLC",6
+2025,l2_adas,reporting_entity,comma.ai,4
+2025,l2_adas,reporting_entity,"Daimler Trucks North America, LLC",3
+2025,l2_adas,reporting_entity,"Nissan North America, Inc.",3
+2025,l2_adas,reporting_entity,"Lucid USA, Inc.",2
+2025,l2_adas,reporting_entity,"Chrysler (FCA US, LLC)",1
+2025,l2_adas,reporting_entity,Honda (American Honda Motor Co.),1
+2025,l2_adas,reporting_entity,Nuro,1
+2025,l2_adas,reporting_entity,"Volkswagen Group of America, Inc.",1
+2025,l2_adas,make,TESLA,1043
+2025,l2_adas,make,CADILLAC,24
+2025,l2_adas,make,GMC,24
+2025,l2_adas,make,CHEVROLET,17
+2025,l2_adas,make,SUBARU,16
+2025,l2_adas,make,TOYOTA,12
+2025,l2_adas,make,FORD,10
+2025,l2_adas,make,RIVIAN,10
+2025,l2_adas,make,HYUNDAI,7
+2025,l2_adas,make,KIA,7
+2025,l2_adas,make,BMW,6
+2025,l2_adas,make,MERCEDES-BENZ,6
+2025,l2_adas,make,FREIGHTLINER,3
+2025,l2_adas,make,BUICK,2
+2025,l2_adas,make,HONDA,2
+2025,l2_adas,make,LUCID,2
+2025,l2_adas,make,NISSAN,2
+2025,l2_adas,make,AUDI,1
+2025,l2_adas,make,INFINITI,1
+2025,l2_adas,make,JEEP,1
+2025,l2_adas,make,LINCOLN,1
+2025,l2_adas,make,MINI,1
+2025,l2_adas,make,VOLKSWAGEN,1
+2025,l2_adas,injury_severity,unknown,1004
+2025,l2_adas,injury_severity,no_injury,101
+2025,l2_adas,injury_severity,minor,49
+2025,l2_adas,injury_severity,fatality,18
+2025,l2_adas,injury_severity,serious,17
+2025,l2_adas,injury_severity,moderate,10
+2025,l2_adas,crash_with,Unknown,551
+2025,l2_adas,crash_with,Other Fixed Object,201
+2025,l2_adas,crash_with,Passenger Car,140
+2025,l2_adas,crash_with,SUV,97
+2025,l2_adas,crash_with,"Other, see Narrative",84
+2025,l2_adas,crash_with,Pickup Truck,34
+2025,l2_adas,crash_with,Pole / Tree,24
+2025,l2_adas,crash_with,Animal,20
+2025,l2_adas,crash_with,Heavy Truck,20
+2025,l2_adas,crash_with,Van,12
+2025,l2_adas,crash_with,Non-Motorist: Cyclist,7
+2025,l2_adas,crash_with,First Responder Vehicle,5
+2025,l2_adas,crash_with,Motorcycle,4
+2025,l2_adas,order_regime,third_amendment,764
+2025,l2_adas,order_regime,original_to_second_amendment,435
+2025,other_or_unknown,reporting_entity,"Tesla, Inc.",8
+2025,other_or_unknown,reporting_entity,"VinFast Auto, LLC",2
+2025,other_or_unknown,reporting_entity,"Kia America, Inc.",1
+2025,other_or_unknown,make,TESLA,8
+2025,other_or_unknown,make,VINFAST,2
+2025,other_or_unknown,make,KIA,1
+2025,other_or_unknown,injury_severity,unknown,5
+2025,other_or_unknown,injury_severity,minor,2
+2025,other_or_unknown,injury_severity,serious,2
+2025,other_or_unknown,injury_severity,moderate,1
+2025,other_or_unknown,injury_severity,no_injury,1
+2025,other_or_unknown,crash_with,Non-Motorist: Pedestrian,2
+2025,other_or_unknown,crash_with,Passenger Car,2
+2025,other_or_unknown,crash_with,Unknown,2
+2025,other_or_unknown,crash_with,First Responder Vehicle,1
+2025,other_or_unknown,crash_with,Heavy Truck,1
+2025,other_or_unknown,crash_with,Other Fixed Object,1
+2025,other_or_unknown,crash_with,SUV,1
+2025,other_or_unknown,crash_with,Van,1
+2025,other_or_unknown,order_regime,third_amendment,9
+2025,other_or_unknown,order_regime,original_to_second_amendment,2
+2026,ads,reporting_entity,Waymo LLC,946
+2026,ads,reporting_entity,Avride Inc.,72
+2026,ads,reporting_entity,"Zoox, Inc.",70
+2026,ads,reporting_entity,"Tesla, Inc.",33
+2026,ads,reporting_entity,May Mobility,11
+2026,ads,reporting_entity,Motional,11
+2026,ads,reporting_entity,"Aurora Operations, Inc.",5
+2026,ads,reporting_entity,MOIA America LLC,5
+2026,ads,reporting_entity,Nuro,5
+2026,ads,reporting_entity,Gatik AI Inc.,4
+2026,ads,reporting_entity,PlusAI Inc,2
+2026,ads,reporting_entity,Stack AV,2
+2026,ads,reporting_entity,Waabi,2
+2026,ads,reporting_entity,"Beep, Inc.",1
+2026,ads,reporting_entity,Bot Auto,1
+2026,ads,reporting_entity,"TORC Robotics, Inc.",1
+2026,ads,reporting_entity,WeRide Corp,1
+2026,ads,make,JAGUAR,881
+2026,ads,make,HYUNDAI,83
+2026,ads,make,ZEEKR,65
+2026,ads,make,ZOOX,50
+2026,ads,make,TOYOTA,35
+2026,ads,make,TESLA,33
+2026,ads,make,PETERBILT,8
+2026,ads,make,VOLKSWAGEN,5
+2026,ads,make,ISUZU,4
+2026,ads,make,FREIGHTLINER,2
+2026,ads,make,INTERNATIONAL,2
+2026,ads,make,KARSAN,1
+2026,ads,make,KENWORTH,1
+2026,ads,make,LUCID,1
+2026,ads,make,NISSAN,1
+2026,ads,injury_severity,no_injury,1037
+2026,ads,injury_severity,minor,99
+2026,ads,injury_severity,unknown,19
+2026,ads,injury_severity,moderate,10
+2026,ads,injury_severity,serious,6
+2026,ads,injury_severity,fatality,1
+2026,ads,crash_with,Passenger Car,360
+2026,ads,crash_with,SUV,299
+2026,ads,crash_with,Pickup Truck,141
+2026,ads,crash_with,Heavy Truck,99
+2026,ads,crash_with,"Other, see Narrative",85
+2026,ads,crash_with,Other Fixed Object,63
+2026,ads,crash_with,Van,37
+2026,ads,crash_with,Bus,32
+2026,ads,crash_with,Animal,11
+2026,ads,crash_with,Pole / Tree,11
+2026,ads,crash_with,Motorcycle,10
+2026,ads,crash_with,Non-Motorist: Cyclist,10
+2026,ads,crash_with,First Responder Vehicle,6
+2026,ads,crash_with,Non-Motorist: Scooter - Skateboard,4
+2026,ads,crash_with,Non-Motorist: Pedestrian,3
+2026,ads,crash_with,Non-Motorist: Other,1
+2026,ads,order_regime,third_amendment,1172
+2026,l2_adas,reporting_entity,"Tesla, Inc.",1731
+2026,l2_adas,reporting_entity,"General Motors, LLC",72
+2026,l2_adas,reporting_entity,Ford Motor Company,33
+2026,l2_adas,reporting_entity,"Kia America, Inc.",9
+2026,l2_adas,reporting_entity,"BMW of North America, LLC",8
+2026,l2_adas,reporting_entity,Hyundai Motor America,7
+2026,l2_adas,reporting_entity,"Subaru of America, Inc.",5
+2026,l2_adas,reporting_entity,"Chrysler (FCA US, LLC)",4
+2026,l2_adas,reporting_entity,comma.ai,4
+2026,l2_adas,reporting_entity,"Nissan North America, Inc.",4
+2026,l2_adas,reporting_entity,NVIDIA CORP,3
+2026,l2_adas,reporting_entity,"Rivian Automotive, LLC",3
+2026,l2_adas,reporting_entity,Honda (American Honda Motor Co.),2
+2026,l2_adas,reporting_entity,"Lucid USA, Inc.",2
+2026,l2_adas,reporting_entity,"Mercedes-Benz USA, LLC",2
+2026,l2_adas,reporting_entity,Toyota Motor Engineering & Manufacturing,2
+2026,l2_adas,reporting_entity,"Daimler Trucks North America, LLC",1
+2026,l2_adas,reporting_entity,"VinFast Auto, LLC",1
+2026,l2_adas,reporting_entity,Waymo LLC,1
+2026,l2_adas,reporting_entity,Wayve.ai,1
+2026,l2_adas,make,TESLA,1731
+2026,l2_adas,make,FORD,31
+2026,l2_adas,make,CHEVROLET,27
+2026,l2_adas,make,GMC,24
+2026,l2_adas,make,CADILLAC,20
+2026,l2_adas,make,KIA,10
+2026,l2_adas,make,BMW,7
+2026,l2_adas,make,HYUNDAI,7
+2026,l2_adas,make,MERCEDES-BENZ,5
+2026,l2_adas,make,SUBARU,5
+2026,l2_adas,make,TOYOTA,5
+2026,l2_adas,make,NISSAN,4
+2026,l2_adas,make,LINCOLN,3
+2026,l2_adas,make,RIVIAN,3
+2026,l2_adas,make,HONDA,2
+2026,l2_adas,make,LUCID,2
+2026,l2_adas,make,RAM,2
+2026,l2_adas,make,BUICK,1
+2026,l2_adas,make,DODGE,1
+2026,l2_adas,make,FREIGHTLINER,1
+2026,l2_adas,make,JAGUAR,1
+2026,l2_adas,make,JEEP,1
+2026,l2_adas,make,MINI,1
+2026,l2_adas,make,VINFAST,1
+2026,l2_adas,injury_severity,unknown,1762
+2026,l2_adas,injury_severity,no_injury,49
+2026,l2_adas,injury_severity,minor,41
+2026,l2_adas,injury_severity,fatality,16
+2026,l2_adas,injury_severity,serious,16
+2026,l2_adas,injury_severity,moderate,11
+2026,l2_adas,crash_with,Unknown,1028
+2026,l2_adas,crash_with,Other Fixed Object,280
+2026,l2_adas,crash_with,Passenger Car,186
+2026,l2_adas,crash_with,SUV,153
+2026,l2_adas,crash_with,"Other, see Narrative",72
+2026,l2_adas,crash_with,Pole / Tree,57
+2026,l2_adas,crash_with,Pickup Truck,56
+2026,l2_adas,crash_with,Heavy Truck,24
+2026,l2_adas,crash_with,Animal,13
+2026,l2_adas,crash_with,Van,6
+2026,l2_adas,crash_with,Motorcycle,5
+2026,l2_adas,crash_with,Non-Motorist: Cyclist,4
+2026,l2_adas,crash_with,Non-Motorist: Pedestrian,4
+2026,l2_adas,crash_with,Bus,3
+2026,l2_adas,crash_with,First Responder Vehicle,3
+2026,l2_adas,crash_with,Non-Motorist: Scooter - Skateboard,1
+2026,l2_adas,order_regime,third_amendment,1895
+2026,other_or_unknown,reporting_entity,"Tesla, Inc.",20
+2026,other_or_unknown,make,TESLA,20
+2026,other_or_unknown,injury_severity,unknown,13
+2026,other_or_unknown,injury_severity,fatality,3
+2026,other_or_unknown,injury_severity,no_injury,3
+2026,other_or_unknown,injury_severity,moderate,1
+2026,other_or_unknown,crash_with,Unknown,8
+2026,other_or_unknown,crash_with,Other Fixed Object,6
+2026,other_or_unknown,crash_with,Passenger Car,3
+2026,other_or_unknown,crash_with,"Other, see Narrative",2
+2026,other_or_unknown,crash_with,SUV,1
+2026,other_or_unknown,order_regime,third_amendment,20

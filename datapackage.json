@@ -1,0 +1,374 @@
+{
+  "name": "automated-vehicle-crashes",
+  "title": "Crashes Reported for Automated Driving Systems and Level 2 Driver Assistance (NHTSA Standing General Order), 2021-2026",
+  "description": "Crash reports that manufacturers and operators of vehicles with Automated Driving Systems (ADS, such as robotaxis) and Level 2 driver assistance (ADAS, such as Tesla Autopilot or GM Super Cruise) have filed with the US National Highway Traffic Safety Administration (NHTSA) under Standing General Order 2021-01 and its amendments, from July 2021. One row per report with a few de-identified fields (system, reporting entity, make, model, incident month, state, crash partner, highest injury severity), plus counts by month and system and yearly breakdowns by reporting entity, make, injury severity and crash partner. Report counts are not normalised by miles driven or fleet size, so they do not compare the safety of companies or systems; one crash can produce reports from several companies; and what must be reported changed with each amendment of the order. Source: NHTSA SGO 2021-01 incident report CSV files.",
+  "status": "monitored",
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: work of the US federal government (17 U.S.C. 105), published by the National Highway Traffic Safety Administration on its public website with personal and confidential business information redacted.",
+      "path": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NHTSA, Standing General Order 2021-01 incident reports, ADS, Level 2 ADAS and OTHER CSV files (reports filed under the Third Amended order, from 16 June 2025; updated monthly)",
+      "path": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/SGO-2021-01_Incident_Reports_ADS.csv"
+    },
+    {
+      "title": "NHTSA, Standing General Order 2021-01 incident reports, archive of reports filed 29 June 2021 to 15 June 2025 (ADS, Level 2 ADAS and OTHER CSV files)",
+      "path": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/Archive-2021-2025/SGO-2021-01_Incident_Reports_ADS.csv"
+    },
+    {
+      "title": "NHTSA, Standing General Order 2021-01 Data Dictionary (third amendment, 16 November 2026) and the 2021-2025 data element definitions",
+      "path": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/SGO-2021-01_Data_Element_Definitions.pdf"
+    },
+    {
+      "title": "NHTSA, Standing General Order on Crash Reporting (the order, its amendments and NHTSA's notes on the data)",
+      "path": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "resources": [
+    {
+      "path": "data/sgo-reports-by-month.csv",
+      "name": "sgo-reports-by-month",
+      "title": "SGO crash reports per incident month and system, June 2021 onwards",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string",
+            "format": "default",
+            "description": "Month of the crash (YYYY-MM), from NHTSA's Incident Date. Runs from June 2021 (the order took effect on 29 June 2021) to the latest month in which NHTSA received reports.",
+            "constraints": {
+              "pattern": "^\\d{4}-\\d{2}$"
+            }
+          },
+          {
+            "name": "system",
+            "type": "string",
+            "description": "ads (Automated Driving System), l2_adas (Level 2 advanced driver assistance system) or other_or_unknown: the NHTSA file the report's latest version sits in (NHTSA's OTHER file holds reports where the automation level was unknown or unclear).",
+            "constraints": {
+              "enum": [
+                "ads",
+                "l2_adas",
+                "other_or_unknown"
+              ]
+            }
+          },
+          {
+            "name": "reports",
+            "type": "integer",
+            "description": "Crash reports (distinct NHTSA Report IDs, each counted once at its latest version) for crashes in this month. Not normalised by miles driven or fleet size."
+          },
+          {
+            "name": "incidents",
+            "type": "integer",
+            "description": "Distinct crashes among those reports, by NHTSA's Same Incident ID (a report without one counts as its own crash). Lower than reports when several companies reported the same crash."
+          },
+          {
+            "name": "reports_fatality",
+            "type": "integer",
+            "description": "Reports whose highest injury severity alleged is a fatality."
+          },
+          {
+            "name": "reports_injury",
+            "type": "integer",
+            "description": "Reports whose highest injury severity alleged is serious, moderate or minor (not fatal)."
+          },
+          {
+            "name": "partial",
+            "type": "boolean",
+            "description": "true for the latest month(s): NHTSA had received reports only to the middle of that month, so its counts are incomplete."
+          }
+        ],
+        "primaryKey": [
+          "month",
+          "system"
+        ]
+      }
+    },
+    {
+      "path": "data/sgo-reports-by-year.csv",
+      "name": "sgo-reports-by-year",
+      "title": "SGO crash reports per incident year and system, broken down by reporting entity, make, injury severity, crash partner and order version",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year of the crash. 2021 starts in June; the latest year is incomplete."
+          },
+          {
+            "name": "system",
+            "type": "string",
+            "description": "ads, l2_adas or other_or_unknown (see sgo-reports-by-month).",
+            "constraints": {
+              "enum": [
+                "ads",
+                "l2_adas",
+                "other_or_unknown"
+              ]
+            }
+          },
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "What the reports are split by: reporting_entity (the company that filed the report), make (of the subject vehicle), injury_severity (highest alleged, harmonised: fatality, serious, moderate, minor, no_injury, unknown), crash_with (NHTSA's crash partner category) or order_regime (the order version the report was first filed under). Each breakdown sums to the year's reports for that system.",
+            "constraints": {
+              "enum": [
+                "reporting_entity",
+                "make",
+                "injury_severity",
+                "crash_with",
+                "order_regime"
+              ]
+            }
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "The value of the breakdown, as NHTSA gives it (makes upper-cased). 'Not stated' where the field is blank."
+          },
+          {
+            "name": "reports",
+            "type": "integer",
+            "description": "Crash reports. Counts by company reflect how many vehicles each runs, how far they drive, where, and how each learns of crashes: they do not rank safety."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "system",
+          "breakdown",
+          "category"
+        ]
+      }
+    },
+    {
+      "path": "data/sgo-crash-reports.csv",
+      "name": "sgo-crash-reports",
+      "title": "SGO crash reports, one row per report (latest version), de-identified fields",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "report_id",
+            "type": "string",
+            "description": "NHTSA Report ID, unique per report; updates to a report keep the ID and get a new version."
+          },
+          {
+            "name": "same_incident_id",
+            "type": "string",
+            "description": "NHTSA's identifier for the crash; reports from different companies about the same crash share it. Blank in 42 reports."
+          },
+          {
+            "name": "system",
+            "type": "string",
+            "description": "ads, l2_adas or other_or_unknown: the NHTSA file the latest version sits in.",
+            "constraints": {
+              "enum": [
+                "ads",
+                "l2_adas",
+                "other_or_unknown"
+              ]
+            }
+          },
+          {
+            "name": "order_regime",
+            "type": "string",
+            "description": "Order version the report was first filed under: original_to_second_amendment (filed 29 June 2021 to 15 June 2025; NHTSA's archive files) or third_amendment (filed from 16 June 2025).",
+            "constraints": {
+              "enum": [
+                "original_to_second_amendment",
+                "third_amendment"
+              ]
+            }
+          },
+          {
+            "name": "latest_version",
+            "type": "integer",
+            "description": "Version number of the latest version; the other fields come from it."
+          },
+          {
+            "name": "first_report_type",
+            "type": "string",
+            "description": "Report type of the first version as filed: 1-Day, 5-Day, Monthly, 10-Day Update or Update. The types and deadlines changed with the amendments (1-Day and 10-Day Update ended with the third amendment; 5-Day began with the second)."
+          },
+          {
+            "name": "reporting_entity",
+            "type": "string",
+            "description": "Company that filed the report (manufacturer or operator), as NHTSA gives it."
+          },
+          {
+            "name": "make",
+            "type": "string",
+            "description": "Make of the subject vehicle, upper-cased (for example JAGUAR for Waymo's I-Pace vehicles)."
+          },
+          {
+            "name": "model",
+            "type": "string",
+            "description": "Model of the subject vehicle, as reported."
+          },
+          {
+            "name": "model_year",
+            "type": "string",
+            "description": "Model year (four digits), blank if unknown.",
+            "constraints": {
+              "pattern": "^(\\d{4})?$"
+            }
+          },
+          {
+            "name": "driver_operator_type",
+            "type": "string",
+            "description": "Who was responsible for driving: Consumer, In-Vehicle (Commercial / Test), Remote (Commercial / Test), None, and so on, as reported."
+          },
+          {
+            "name": "automation_engaged",
+            "type": "string",
+            "description": "NHTSA's 'Automation System Engaged?' field: ADAS, ADS or Unknown, see Narrative."
+          },
+          {
+            "name": "incident_month",
+            "type": "string",
+            "description": "Month of the crash (YYYY-MM); blank if unknown (25 reports, including one with a 1900 placeholder date).",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "first_submission_month",
+            "type": "string",
+            "description": "Month the first version was submitted (YYYY-MM).",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "latest_submission_month",
+            "type": "string",
+            "description": "Month the latest version was submitted (YYYY-MM).",
+            "constraints": {
+              "pattern": "^(\\d{4}-\\d{2})?$"
+            }
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "US state (two-letter code) where the crash happened, as reported; blank if not given. Finer location is not included."
+          },
+          {
+            "name": "roadway_type",
+            "type": "string",
+            "description": "NHTSA's roadway type (Highway / Freeway, Street, Intersection, Parking Lot, ...)."
+          },
+          {
+            "name": "crash_with",
+            "type": "string",
+            "description": "NHTSA's crash partner category: Passenger Car, SUV, Pickup Truck, Heavy Truck, Non-Motorist: Pedestrian, Other Fixed Object, Unknown, and so on."
+          },
+          {
+            "name": "injury_severity",
+            "type": "string",
+            "description": "Highest injury severity alleged, harmonised across order versions.",
+            "constraints": {
+              "enum": [
+                "fatality",
+                "serious",
+                "moderate",
+                "minor",
+                "no_injury",
+                "unknown"
+              ]
+            }
+          },
+          {
+            "name": "injury_severity_reported",
+            "type": "string",
+            "description": "Highest injury severity alleged, as NHTSA gives it. From 16 June 2025 the categories split by hospitalisation and add 'Property Damage. No Injured Reported'."
+          }
+        ],
+        "primaryKey": [
+          "report_id"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "reports-by-month",
+      "title": "Crash reports per month, ADS and Level 2 ADAS (counts, not normalised by miles driven; the order's rules changed on 16 June 2025)",
+      "resources": [
+        "sgo-reports-by-month"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": "datum.system !== 'other_or_unknown' && datum.partial !== true && datum.partial !== 'true'"
+          },
+          {
+            "calculate": "datum.system === 'ads' ? 'ADS' : 'Level 2 ADAS'",
+            "as": "System"
+          }
+        ],
+        "mark": {
+          "type": "line"
+        },
+        "encoding": {
+          "x": {
+            "field": "month",
+            "type": "temporal",
+            "axis": {
+              "title": "Month of crash"
+            }
+          },
+          "y": {
+            "field": "reports",
+            "type": "quantitative",
+            "axis": {
+              "title": "Crash reports"
+            }
+          },
+          "color": {
+            "field": "System",
+            "type": "nominal"
+          },
+          "tooltip": [
+            {
+              "field": "month",
+              "type": "temporal",
+              "format": "%b %Y",
+              "title": "Month"
+            },
+            {
+              "field": "System",
+              "type": "nominal"
+            },
+            {
+              "field": "reports",
+              "type": "quantitative",
+              "title": "Reports"
+            },
+            {
+              "field": "incidents",
+              "type": "quantitative",
+              "title": "Crashes"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

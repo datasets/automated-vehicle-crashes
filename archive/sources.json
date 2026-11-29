@@ -1,0 +1,50 @@
+{
+  "archive/current/SGO-2021-01_Incident_Reports_ADS.csv": {
+    "url": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/SGO-2021-01_Incident_Reports_ADS.csv",
+    "retrieved": "2026-11-29",
+    "bytes": 3132623,
+    "sha256": "326809a7d3753dfd573c3a1ae4084eb3b18587970d083d589fa6fb0b5e9181f7"
+  },
+  "archive/current/SGO-2021-01_Incident_Reports_ADAS.csv": {
+    "url": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/SGO-2021-01_Incident_Reports_ADAS.csv",
+    "retrieved": "2026-11-29",
+    "bytes": 2760225,
+    "sha256": "427fa7a0a4f62d8b8f6859589e0eb8172b8cac69086566f70b83a9d40cc817bb"
+  },
+  "archive/current/SGO-2021-01_Incident_Reports_OTHER.csv": {
+    "url": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/SGO-2021-01_Incident_Reports_OTHER.csv",
+    "retrieved": "2026-11-29",
+    "bytes": 35399,
+    "sha256": "d8331c51540c77d92c5b8d3df0f9e3b814531a9efefb26753f67d5dc0f7b697a"
+  },
+  "archive/current/SGO-2021-01_Data_Element_Definitions.pdf": {
+    "url": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/SGO-2021-01_Data_Element_Definitions.pdf",
+    "retrieved": "2026-11-29",
+    "bytes": 531541,
+    "sha256": "8c01355d4851f4f1e5e3d729a8112991a4aa2a0e0b20416f08313174b2facfa3"
+  },
+  "archive/2021-2025/SGO-2021-01_Incident_Reports_ADS.csv": {
+    "url": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/Archive-2021-2025/SGO-2021-01_Incident_Reports_ADS.csv",
+    "retrieved": "2026-11-29",
+    "bytes": 3943732,
+    "sha256": "cb2b38a21e2ce5c2337dfa0cffe8d6fce5e422cf93fe4c78942eec5cf72f41ba"
+  },
+  "archive/2021-2025/SGO-2021-01_Incident_Reports_ADAS.csv": {
+    "url": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/Archive-2021-2025/SGO-2021-01_Incident_Reports_ADAS.csv",
+    "retrieved": "2026-11-29",
+    "bytes": 4092534,
+    "sha256": "99579d4c9add8f2fd0adfcff9199210fee8aaf9cbaf64347fd7adbb4446b6f5e"
+  },
+  "archive/2021-2025/SGO-2021-01_Incident_Reports_OTHER.csv": {
+    "url": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/Archive-2021-2025/SGO-2021-01_Incident_Reports_OTHER.csv",
+    "retrieved": "2026-11-29",
+    "bytes": 1155114,
+    "sha256": "2464171f22671aa52047ed2e32a3442801ac85d4409f692acea3bf8c6c250899"
+  },
+  "archive/2021-2025/SGO-2021-01_Data_Element_Definitions.pdf": {
+    "url": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/Archive-2021-2025/SGO-2021-01_Data_Element_Definitions.pdf",
+    "retrieved": "2026-11-29",
+    "bytes": 418733,
+    "sha256": "df7569df7b7259a9bd59e3335d6929c15e46619cf80aaee2a33a253e727dedbc"
+  }
+}
