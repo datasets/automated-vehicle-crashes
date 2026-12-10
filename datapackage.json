@@ -1,7 +1,7 @@
 {
   "name": "automated-vehicle-crashes",
-  "title": "Crashes Reported for Automated Driving Systems and Level 2 Driver Assistance (NHTSA Standing General Order), 2021-2026",
-  "description": "Crash reports that manufacturers and operators of vehicles with Automated Driving Systems (ADS, such as robotaxis) and Level 2 driver assistance (ADAS, such as Tesla Autopilot or GM Super Cruise) have filed with the US National Highway Traffic Safety Administration (NHTSA) under Standing General Order 2021-01 and its amendments, from July 2021. One row per report with a few selected public fields (system, reporting entity, make, model, incident month, state, crash partner, highest injury severity), plus counts by month and system and yearly breakdowns by reporting entity, make, injury severity and crash partner. Report counts are not normalised by miles driven or fleet size, so they do not compare the safety of companies or systems; one crash can produce reports from several companies; and reporting criteria, deadlines and definitions changed across the order's amendments, limiting comparisons across regimes. Source: NHTSA SGO 2021-01 incident report CSV files.",
+  "title": "NHTSA Crash Reports: Automated Driving and Level 2 Assistance",
+  "description": "Company reports to NHTSA for automated driving systems and Level 2 driver assistance, July 2021–October 2026, with monthly and annual summaries. Counts are reports, not crash rates or safety comparisons; reporting rules changed and one crash can have multiple reports.",
   "status": "monitored",
   "licenses": [
     {

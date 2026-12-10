@@ -1,3 +1,7 @@
+Company reports to NHTSA for automated driving systems and Level 2 driver assistance, July 2021–October 2026, with monthly and annual summaries. Counts are reports, not crash rates or safety comparisons; reporting rules changed and one crash can have multiple reports.
+
+## Coverage and sources
+
 Crash reports that companies have filed with the US National Highway Traffic Safety Administration (NHTSA) for vehicles with Automated Driving Systems (ADS, such as driverless robotaxis) and Level 2 driver assistance (ADAS, such as Tesla Autopilot or GM Super Cruise, where a human driver must supervise), under NHTSA's Standing General Order 2021-01 and its amendments. From July 2021 to NHTSA's release of 16 November 2026 (reports received to 15 October 2026) there are 9,088 reports: 3,644 for ADS, 5,359 for Level 2 ADAS and 85 where the automation level was unknown, about 8,654 distinct crashes (an estimate, see Caveats). These are counts of reports, not crash rates: NHTSA does not normalise them by miles driven or fleet size, so they cannot say which company or system is safer.
 
 ## What stands out
