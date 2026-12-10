@@ -1,4 +1,4 @@
-Company reports to NHTSA for automated driving systems and Level 2 driver assistance, July 2021–October 2026, with monthly and annual summaries. Counts are reports, not crash rates or safety comparisons; reporting rules changed and one crash can have multiple reports.
+Company reports to NHTSA for automated driving systems and Level 2 driver assistance, June 2021–October 2026, with monthly and annual summaries. Counts are reports, not crash rates or safety comparisons; reporting rules changed and one crash can have multiple reports.
 
 ## Coverage and sources
 
