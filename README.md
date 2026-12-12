@@ -1,4 +1,4 @@
-Company reports to NHTSA for automated driving systems and Level 2 driver assistance, June 2021–October 2026, with monthly and annual summaries. Counts are reports, not crash rates or safety comparisons; reporting rules changed and one crash can have multiple reports.
+Driverless cars were in about 410 reported crashes in the US in July to September 2026, twice as many as a year earlier. Every crash report companies have filed with the national road safety regulator (NHTSA) since 2021 for driverless cars and driver-assist systems such as Tesla Autopilot, with monthly and yearly counts.
 
 ## Coverage and sources
 

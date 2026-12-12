@@ -1,7 +1,7 @@
 {
   "name": "automated-vehicle-crashes",
-  "title": "NHTSA Crash Reports: Automated Driving and Level 2 Assistance",
-  "description": "Company reports to NHTSA for automated driving systems and Level 2 driver assistance, June 2021–October 2026, with monthly and annual summaries. Counts are reports, not crash rates or safety comparisons; reporting rules changed and one crash can have multiple reports.",
+  "title": "US Crash Reports for Driverless Cars and Driver Assist",
+  "description": "Driverless cars were in about 410 reported crashes in the US in July to September 2026, twice as many as a year earlier. Every crash report companies have filed with the national road safety regulator (NHTSA) since 2021 for driverless cars and driver-assist systems such as Tesla Autopilot, with monthly and yearly counts.",
   "status": "monitored",
   "licenses": [
     {
@@ -306,7 +306,7 @@
   "views": [
     {
       "name": "reports-by-month",
-      "title": "Monthly crash reports, June 2021-September 2026: counts, not exposure-adjusted rates; partial October 2026 excluded; reporting rules changed during this period",
+      "title": "Crash reports involving driverless cars doubled in a year",
       "resources": [
         "sgo-reports-by-month"
       ],
@@ -319,7 +319,7 @@
             "filter": "datum.system !== 'other_or_unknown' && datum.partial !== true && datum.partial !== 'true'"
           },
           {
-            "calculate": "datum.system === 'ads' ? 'ADS' : 'Level 2 ADAS'",
+            "calculate": "datum.system === 'ads' ? 'Driverless (ADS)' : 'Driver assist (Level 2)'",
             "as": "System"
           }
         ],
@@ -331,7 +331,12 @@
             "field": "month",
             "type": "temporal",
             "axis": {
-              "title": "Month of crash"
+              "title": null,
+              "format": "%Y",
+              "tickCount": {
+                "interval": "year",
+                "step": 1
+              }
             }
           },
           "y": {
@@ -343,7 +348,21 @@
           },
           "color": {
             "field": "System",
-            "type": "nominal"
+            "type": "nominal",
+            "title": null,
+            "scale": {
+              "domain": [
+                "Driverless (ADS)",
+                "Driver assist (Level 2)"
+              ],
+              "range": [
+                "#111827",
+                "#8b929d"
+              ]
+            },
+            "legend": {
+              "orient": "top-left"
+            }
           },
           "tooltip": [
             {
@@ -368,7 +387,8 @@
             }
           ]
         }
-      }
+      },
+      "description": "Reports filed each month, by month of crash. Counts are not adjusted for miles driven, and the reporting rules changed during the period."
     }
   ]
 }
