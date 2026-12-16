@@ -306,7 +306,7 @@
   "views": [
     {
       "name": "reports-by-month",
-      "title": "Crash reports involving driverless cars doubled in a year",
+      "title": "Crash reports involving automated driving systems more than doubled in a year",
       "resources": [
         "sgo-reports-by-month"
       ],
@@ -352,7 +352,7 @@
             "title": null,
             "scale": {
               "domain": [
-                "Driverless (ADS)",
+                "Automated driving systems (ADS)",
                 "Driver assist (Level 2)"
               ],
               "range": [
@@ -388,7 +388,7 @@
           ]
         }
       },
-      "description": "Reports filed each month, by month of crash. Counts are not adjusted for miles driven, and the reporting rules changed during the period."
+      "description": "Crash reports by month of crash. Counts are not adjusted for miles driven, and the reporting rules changed during the period."
     }
   ]
 }
