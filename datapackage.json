@@ -319,7 +319,7 @@
             "filter": "datum.system !== 'other_or_unknown' && datum.partial !== true && datum.partial !== 'true'"
           },
           {
-            "calculate": "datum.system === 'ads' ? 'Driverless (ADS)' : 'Driver assist (Level 2)'",
+            "calculate": "datum.system === 'ads' ? 'Automated driving systems (ADS)' : 'Driver assist (Level 2)'",
             "as": "System"
           }
         ],
