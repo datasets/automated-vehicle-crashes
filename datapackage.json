@@ -1,7 +1,7 @@
 {
   "name": "automated-vehicle-crashes",
   "title": "US Crash Reports for Driverless Cars and Driver Assist",
-  "description": "Driverless cars were in about 410 reported crashes in the US in July to September 2026, twice as many as a year earlier. Every crash report companies have filed with the national road safety regulator (NHTSA) since 2021 for driverless cars and driver-assist systems such as Tesla Autopilot, with monthly and yearly counts.",
+  "description": "Self-driving vehicles, some with a safety driver on board, were in about 410 reported crashes in the US in July to September 2026, twice as many as a year earlier. Every crash report companies have filed with the national road safety regulator (NHTSA) since 2021 for driverless cars and driver-assist systems such as Tesla Autopilot, with monthly and yearly counts.",
   "status": "monitored",
   "licenses": [
     {
@@ -20,7 +20,7 @@
       "path": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/Archive-2021-2025/SGO-2021-01_Incident_Reports_ADS.csv"
     },
     {
-      "title": "NHTSA, Standing General Order 2021-01 Data Dictionary (third amendment, 16 November 2026) and the 2021-2025 data element definitions",
+      "title": "NHTSA, Standing General Order 2021-01 Data Dictionary (third amendment, 15 December 2026) and the 2021-2025 data element definitions",
       "path": "https://static.nhtsa.gov/odi/ffdd/sgo-2021-01/SGO-2021-01_Data_Element_Definitions.pdf"
     },
     {
@@ -306,7 +306,7 @@
   "views": [
     {
       "name": "reports-by-month",
-      "title": "Crash reports involving automated driving systems more than doubled in a year",
+      "title": "Crash reports involving automated driving systems roughly doubled in a year",
       "resources": [
         "sgo-reports-by-month"
       ],
